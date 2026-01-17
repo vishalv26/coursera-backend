@@ -1,0 +1,22 @@
+# Visual Studio / .NET ignores
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# DotNet core
+project.lock.json
+project.fragment.lock.json
+
+# Rider
+.idea/
+
+# Logs
+logs/
+*.log
+
+# User-specific files
+.vscode/
